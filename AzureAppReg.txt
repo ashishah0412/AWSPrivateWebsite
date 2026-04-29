@@ -1,0 +1,8 @@
+cdclient id - a1230541-e479-43ef-9c23-44483a4fbbe5
+tenant id - 050c1655-436e-454c-9e97-8a2b1135cf62
+
+client secret - ZZX8Q~CAqVqCWtaiVQcUgd5IzzGbbS3Db2VlhbUM
+
+entra_redirect_uri = "https://pvt-website-auth.auth.us-east-1.amazoncognito.com/oauth2/idpresponse"
+
+pvt-website-auth.auth.us-east-1.amazoncognito.com

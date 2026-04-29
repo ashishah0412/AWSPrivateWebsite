@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+crash.log
+
+# Lambda zips
+lambda-functions/**/*.zip
+
+# React
+react-app/node_modules/
+react-app/build/
+react-app/.env
+
+# OS
+.DS_Store
+Thumbs.db

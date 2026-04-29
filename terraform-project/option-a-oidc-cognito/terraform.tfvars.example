@@ -1,0 +1,20 @@
+# ============================================================
+# Option A — OIDC + Cognito : example variable values
+# Copy to terraform.tfvars and fill in your real values
+# ============================================================
+
+aws_region          = "us-east-1"
+project_name        = "pvt-web"
+environment         = "production"
+vpc_cidr            = "10.0.0.0/16"
+az_count            = 2
+internal_domain     = "myinternalprivatewebsite.local"
+dynamodb_table_name = "Customers"
+
+# Azure Entra ID — get these from Azure Portal
+entra_tenant_id     = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+entra_client_id     = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+entra_client_secret = "your-client-secret-value"
+
+# Cognito hosted-UI prefix (must be globally unique across all AWS)
+cognito_domain_prefix = "pvt-website-auth"
